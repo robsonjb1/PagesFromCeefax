@@ -35,6 +35,7 @@ public class CeefaxSection
             case CeefaxSectionType.WeatherUK:
             case CeefaxSectionType.WeatherForecast1:
             case CeefaxSectionType.WeatherForecast2:
+            case CeefaxSectionType.TravelTrains:
                 HeadingCol = TeletextControl.AlphaYellow;
                 PromoBackground = TeletextControl.AlphaBlue;
                 PromoCol = TeletextControl.AlphaYellow;
@@ -92,8 +93,11 @@ public class CeefaxSection
             case CeefaxSectionType.Football:
             case CeefaxSectionType.Entertainment:
             case CeefaxSectionType.Business:
-            case CeefaxSectionType.Register:
                 TotalPages = 2;
+                break;
+            
+            case CeefaxSectionType.Register:
+                TotalPages = 3;
                 break;
 
             default:
@@ -167,7 +171,6 @@ public class CeefaxSection
                 break;
             case CeefaxSectionType.Entertainment:
                 Header = Graphics.HeaderEntertainment;
-                PromoFooter = "CEEFAX: The world at your fingertips";
                 break;
             case CeefaxSectionType.WeatherUK:
                 Header = Graphics.HeaderWeather;

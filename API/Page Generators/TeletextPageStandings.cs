@@ -74,11 +74,11 @@ public class TeletextPageStandings(CeefaxContent mc, StandingsData sd)
 
             foreach(var d in _sd.Constructors.Take(8))
             {
-                string eventName = _sd.Diary[eventCount].EventName.Replace("Grand Prix", "");
-                string dateRange = _sd.Diary[eventCount].Date.Replace(" - ", "-");
-                
                 if(eventCount < _sd.Diary.Count)
                 {
+                    string eventName = _sd.Diary[eventCount].EventName.Replace("Grand Prix", "");
+                    string dateRange = _sd.Diary[eventCount].Date.Replace(" - ", "-");
+                
                     TeletextControl eventCol = (eventCount % 2 == 0) ? TeletextControl.AlphaWhite : TeletextControl.AlphaCyan;
                     
                     showEventTitle = !showEventTitle;

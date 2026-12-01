@@ -69,6 +69,9 @@ public class CeefaxContent
         Sections.Add(new CeefaxSection(CeefaxSectionType.MarketsOpen, new Uri("https://www.forexchurch.com/stock-market-hours")));
         Sections.Add(new CeefaxSection(CeefaxSectionType.MarketsOil, new Uri("https://www.hl.co.uk/shares/trading-commodities/brent-crude-oil")));
     
+        // Add Travel departures
+        Sections.Add(new CeefaxSection(CeefaxSectionType.TravelTrains, new Uri("https://www.thetrainline.com/live/departures/stonegate")));
+      
         // Add each section's feed URL to URL cache
         Sections.ForEach(z => UriCache.Add(new CachedUri(z.Feed)));
 

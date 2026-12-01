@@ -53,9 +53,11 @@ namespace API.Services
                         StandingsData standingsData = new(cc);
                         WeatherData weatherData = new(cc);
                         TVListingData listingData = new(cc);
+                        TravelData travelData = new(cc);
                         
                         CarouselService cs = new(
                             new TeletextPageNews(cc),
+                            new TeletextPageTravel(cc, travelData),
                             new TeletextPageMarkets(cc, marketsData),
                             new TeletextPageStandings(cc, standingsData),
                             new TeletextPageWeather(cc, weatherData),

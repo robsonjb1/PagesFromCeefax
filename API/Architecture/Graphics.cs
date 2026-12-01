@@ -39,7 +39,10 @@ public class Graphics
     public readonly static StringBuilder PromoCeefax = new();
     public readonly static StringBuilder PromoChristmas = new();
     public readonly static StringBuilder PromoLoading = new();
-   
+    public readonly static StringBuilder PromoTeletext = new();
+    public readonly static StringBuilder PromoNews = new();
+    public readonly static StringBuilder PromoLinks = new();
+
 
     static Graphics()
     {
@@ -292,6 +295,86 @@ public class Graphics
         PromoTV.AppendLine($"[{TeletextControl.AlphaYellow}][{TeletextControl.NewBackground}]");
         PromoTV.AppendLine(String.Empty);
 
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}]");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}]£¬£h<| ¬ h<| ¬$h<| |h4j=   sh<$");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}] ¬ jws ¬0jws ¬0jws ~k4ju   ¬b{{5000");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}]");
+        PromoTeletext.AppendLine(String.Empty);
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬/////////////////¬¬¬¬¬[{TeletextControl.AlphaYellow}] ...pages of");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]CEEFAX ¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬~¬¬¬[{TeletextControl.AlphaYellow}] information");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬~¬¬¬[{TeletextControl.AlphaYellow}] summoned[{TeletextControl.AlphaCyan}]by");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬~¬¬¬[{TeletextControl.AlphaCyan}] you[{TeletextControl.AlphaYellow}]to your");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬¬¬¬¬[{TeletextControl.AlphaYellow}] tv screen at");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬¬¬¬¬[{TeletextControl.AlphaYellow}] the touch of");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬¬¬¬¬[{TeletextControl.AlphaYellow}] numbered keys");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬¬¬¬¬[{TeletextControl.AlphaYellow}] on a remote-");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬¬¬¬¬[{TeletextControl.AlphaYellow}] control pad.");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬[{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.GraphicsBlue}]¬¬¬¬¬");
+        PromoTeletext.AppendLine($"[{TeletextControl.GraphicsBlue}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬[{TeletextControl.AlphaCyan}] You[{TeletextControl.AlphaYellow}]choose");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaWhite}]                   [{TeletextControl.UpArrow}]     [{TeletextControl.AlphaYellow}]what to read");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaYellow}]THE BBC       [{TeletextControl.GraphicsRed}]¬¬¬¬¬¬¬¬¬[{TeletextControl.AlphaYellow}] and when to");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaYellow}]TELETEXT      [{TeletextControl.GraphicsRed}][{TeletextControl.NewBackground}][{TeletextControl.AlphaWhite}]1 2 3  [{TeletextControl.BlackBackground}][{TeletextControl.AlphaYellow}]read it...");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaYellow}]SERVICE       [{TeletextControl.GraphicsRed}]¬¬¬¬¬¬¬¬¬");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaYellow}]IS CALLED     [{TeletextControl.GraphicsRed}][{TeletextControl.NewBackground}][{TeletextControl.AlphaWhite}]4 5 6  [{TeletextControl.BlackBackground}]");
+        PromoTeletext.AppendLine($"[{TeletextControl.AlphaWhite}]CEEFAX        [{TeletextControl.GraphicsRed}]¬¬¬¬¬¬¬¬¬");
+        PromoTeletext.AppendLine(String.Empty);        
+
+        PromoNews.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}]");
+        PromoNews.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}]£¬£h<| ¬ h<| ¬$h<| |h4j=   sh<$");
+        PromoNews.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}] ¬ jws ¬0jws ¬0jws ~k4ju   ¬b{{5000");
+        PromoNews.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsYellow}]");
+        PromoNews.AppendLine(String.Empty);
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  |||||||||||||||||||||");
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬");
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ¬¬¬ [{TeletextControl.GraphicsCyan}]||||||||||||||||");
+        PromoNews.AppendLine($"[{TeletextControl.AlphaYellow}][{TeletextControl.NewBackground}][{TeletextControl.AlphaBlue}]UP-TO-THE-MINUTE UK AND WORLD NEWS..");
+        PromoNews.AppendLine($" [{TeletextControl.AlphaCyan}][{TeletextControl.NewBackground}][{TeletextControl.AlphaBlue}]POLITICS, SCIENCE AND BUSINESS...");
+        PromoNews.AppendLine($"  [{TeletextControl.AlphaYellow}][{TeletextControl.NewBackground}][{TeletextControl.AlphaBlue}]THE LATEST SPORT, INCLUDING");
+        PromoNews.AppendLine($"   [{TeletextControl.AlphaCyan}][{TeletextControl.NewBackground}][{TeletextControl.AlphaBlue}]FOOTBALL, TENNIS, CRICKET, GOLF");
+        PromoNews.AppendLine($"    [{TeletextControl.AlphaYellow}][{TeletextControl.NewBackground}][{TeletextControl.AlphaBlue}]RUGBY AND MOTOR RACING...");
+        PromoNews.AppendLine($"     [{TeletextControl.AlphaCyan}][{TeletextControl.NewBackground}][{TeletextControl.AlphaBlue}]WEATHER, TV, ENTERTAINMENT");
+        PromoNews.AppendLine($"      [{TeletextControl.AlphaYellow}][{TeletextControl.NewBackground}][{TeletextControl.AlphaBlue}]AND A GREAT DEAL MORE.........");
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ¬¬¬ [{TeletextControl.GraphicsCyan}]||||||||||||||||");
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ¬¬¬ [{TeletextControl.GraphicsCyan}]¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬");
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ¬¬¬||||||||||||||||||");
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬");
+        PromoNews.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ,,,,,,,,,,,,,,,,,,,,,");
+        Utility.PadLines(PromoNews, 2);
+        PromoNews.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.AlphaYellow}]Latest news coming up next >>>");
+       
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsCyan}]0p0             p0       _,");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsCyan}]7 \"d 8d _,$48$_& \" 8d 8d_up 8,_  _$");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsCyan}]5  jj_:h!_5¬  j   j_:j_: 5 6 z )8!   ");
+        PromoLinks.AppendLine($"[{TeletextControl.GraphicsCyan}]  5p8!\"d0*p&55  \"dp8\"dp\"dp 5 e8k_&\"d___");
+        PromoLinks.AppendLine($"[{TeletextControl.GraphicsRed}]                ppppppppp0ppp[{TeletextControl.HoldGraphics}][{TeletextControl.GraphicsMagenta}]ppp[{TeletextControl.GraphicsMagenta}]pp  ");
+        
+        PromoLinks.Append($"[{TeletextControl.GraphicsYellow}]      [{TeletextControl.HoldGraphics}]\"+o~¬/[{TeletextControl.GraphicsWhite}]j[{TeletextControl.GraphicsRed}]");
+        PromoLinks.AppendLine($"[{TeletextControl.NewBackground}][{TeletextControl.GraphicsMagenta}]$,,,[{TeletextControl.GraphicsRed}]¬[{TeletextControl.BlackBackground}]5¬¬¬¬¬¬¬¬//[{TeletextControl.GraphicsWhite}]z%");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]               [{TeletextControl.GraphicsMagenta}]£££££££[{TeletextControl.HoldGraphics}]£!£[{TeletextControl.GraphicsWhite}](,,,,,.//! ");
+        
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]If you have any suggestions or feedback");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]relating to this site, please click on");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]the[{TeletextControl.AlphaYellow}]X (@pfceefax)[{TeletextControl.AlphaWhite}]link at the bottom");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]of the screen.");
+        PromoLinks.AppendLine(String.Empty);
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]If you would like to learn more about");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]the history of Ceefax,[{TeletextControl.AlphaYellow}]the world's");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaYellow}]first teletext service,[{TeletextControl.AlphaWhite}]please visit");
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaWhite}]the website below:");
+        PromoLinks.AppendLine(String.Empty);
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaCyan}]http://teletext.mb21.co.uk");
+        Utility.PadLines(PromoLinks, 4);
+        PromoLinks.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.AlphaYellow}]CEEFAX: The world at your fingertips");
+
+
+
+
+
+
+
+
+
+/*
         PromoCeefax.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsCyan}]0p0             p0       _,");
         PromoCeefax.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsCyan}]7 \"d 8d _,$48$_& \" 8d 8d_up 8,_  _$");
         PromoCeefax.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsCyan}]5  jj_:h!_5¬  j   j_:j_: 5 6 z )8!   ");
@@ -316,7 +399,7 @@ public class Graphics
         PromoCeefax.AppendLine($" @pfceefax[{TeletextControl.GraphicsBlue}]        ¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬");
         PromoCeefax.AppendLine($"[{TeletextControl.GraphicsBlue}]                  ,,,,,,,,,,,,,,,,,,,,,");
         PromoCeefax.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.AlphaYellow}]Latest news coming up next >>>");
-     
+*/  
 
         PromoChristmas.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}]");
         PromoChristmas.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.GraphicsWhite}]                      px|||tp0");
@@ -393,29 +476,6 @@ public class Graphics
         PromoCeefax.AppendLine($"[{TeletextControl.AlphaBlue}][{TeletextControl.NewBackground}][{TeletextControl.AlphaYellow}]Latest news coming up next >>>");
  */      
 
-
-        // PromoCeefax.AppendLine("<p><span class=\"ink7\">" + Utility.BlockGraph("<,,4<,,4<,,4") + "</span>");
-        // PromoCeefax.AppendLine("<span class=\"paper1 ink6\">&nbsp;&nbsp;" + Utility.BlockGraph("|<,h|,$|<,h|,$x<lth| |4") + "&nbsp;</span></p>");
-        // PromoCeefax.AppendLine("<p><span class=\"ink7\">" + Utility.BlockGraph("5b(55b(55j|5") + "</span>");
-        // PromoCeefax.AppendLine("<span class=\"paper1 ink6\">&nbsp;&nbsp;" + Utility.BlockGraph("¬5 j¬,$¬=,j¬,$¬=n¬b¬,¬1") + "&nbsp;</span></p>");
-        // PromoCeefax.AppendLine("<p><span class=\"ink7\">" + Utility.BlockGraph("urp5urp5urp5") + "</span>");
-        // PromoCeefax.AppendLine("<span class=\"paper1 ink6\">&nbsp;&nbsp;" + Utility.BlockGraph("/-,*/,$/-,*/  /%*/*/ /%") + "&nbsp;</span></p>");
-        // PromoCeefax.AppendLine("<br>");
-        // PromoCeefax.AppendLine("<p><span class=\"ink2\">" + Utility.BlockGraph("h,,,,,,,,|4       ") + "</span><span>" + Utility.BlockGraph("j       ") + "</span><span class=\"ink5\">" + Utility.BlockGraph("||||<||||||") + "</span></p>");
-        // PromoCeefax.Append("<p><span class=\"ink2\">" + Utility.BlockGraph("j ") + "</span><span class=\"paper5\">" + Utility.BlockGraph("  $,l ") + "</span><span class=\"ink2\">");
-        // PromoCeefax.AppendLine(Utility.BlockGraph(" w5 ") + "</span><span>" + Utility.BlockGraph("5  (0 h  8! 0 ") + "</span><span class=\"ink5\">" + Utility.BlockGraph("¬¬¬?!+7£¬¬¬") + "</span></p>");
-        // PromoCeefax.Append("<p><span class=\"ink2\">" + Utility.BlockGraph("j ") + "</span><span class=\"paper5\">" + Utility.BlockGraph("    \" ") + "</span><span class=\"ink2\">");
-        // PromoCeefax.Append(Utility.BlockGraph(" }5 ") + "</span><span>" + Utility.BlockGraph("5 d0 ") + "</span><span class=\"ink5\">" + Utility.BlockGraph("|||tp "));
-        // PromoCeefax.Append("</span><span>" + Utility.BlockGraph("£  ") + "</span><span class=\"ink5\">" + Utility.BlockGraph("¬¬ ") + "</span><span>" + Utility.BlockGraph("$1 "));
-        // PromoCeefax.Append("</span><span class=\"ink3\">" + Utility.BlockGraph("% ") + "</span><span class=\"ink5\">" + Utility.BlockGraph("?o¬") + "</span></p>");
-        // PromoCeefax.Append("<p><span class=\"ink2\">" + Utility.BlockGraph("j ") + "</span><span class=\"ink5\">" + Utility.BlockGraph("¬¬¬¬ ") + "</span><span>" + Utility.BlockGraph(",,,,,% "));
-        // PromoCeefax.Append("</span><span class=\"ink5\">" + Utility.BlockGraph("l|") + "</span><span class=\"paper5 ink6\">" + Utility.BlockGraph("  x|t   "));
-        // PromoCeefax.Append("</span><span class=\"ink3\">" + Utility.BlockGraph("  ¬? ") + "</span><span>" + Utility.BlockGraph("1$   ") + "</span><span class=\"ink3\">");
-        // PromoCeefax.AppendLine(Utility.BlockGraph("%j¬") + "</span></p>");
-        // PromoCeefax.Append("<p><span class=\"ink2\">" + Utility.BlockGraph("j ") + "</span><span class=\"ink5\">" + Utility.BlockGraph("//// ") + "</span><span class=\"ink1\">");
-        // PromoCeefax.AppendLine(Utility.BlockGraph("wwww¬5 ") + "</span><span>" + Utility.BlockGraph(",$x¬¬¬¬¬t0  ") + "</span><span class=\"ink1\">" + Utility.BlockGraph("/!        /") + "</span></p>");
-        // PromoCeefax.Append("<p><span class=\"ink2\">" + Utility.BlockGraph("\"£££££ ") + "</span><span class=\"ink1\">" + Utility.BlockGraph("/.../% ") + "</span><span>");
-        // PromoCeefax.AppendLine(Utility.BlockGraph("\"££££///'£") + "</span></p>");
 
         //LogoSunny[0] = "<span class=\"ink6\">" + Utility.BlockGraph("     j") + "</span>";
         //LogoSunny[1] = "<span class=\"ink6\">" + Utility.BlockGraph("  (0 h  8! 0") + "</span>";

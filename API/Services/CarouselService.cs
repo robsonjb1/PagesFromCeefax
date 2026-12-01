@@ -26,9 +26,12 @@ public class CarouselService
     private readonly TeletextPageTV _tt;
     private readonly TeletextPageStandings _ts;
     private readonly TeletextPageMarkets _tm;
-  
-    public CarouselService(TeletextPageNews tn, TeletextPageMarkets tm, TeletextPageStandings ts, TeletextPageWeather tw, TeletextPageTV tt)
+
+    private readonly TeletextPageTravel _tl;
+
+    public CarouselService(TeletextPageNews tn, TeletextPageTravel tl,TeletextPageMarkets tm, TeletextPageStandings ts, TeletextPageWeather tw, TeletextPageTV tt)
     {
+        _tl = tl;
         _tn = tn;
         _tm = tm;
         _ts = ts;
@@ -38,9 +41,10 @@ public class CarouselService
         try
         {
             // This is teletext
-            BuildTeletextPage(Graphics.PromoCeefax);
+            BuildTeletextPage(Graphics.PromoTeletext);
 
             // News section
+            BuildTeletextPage(Graphics.PromoNews);
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Home));
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.World));
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Politics));
@@ -48,6 +52,7 @@ public class CarouselService
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Technology));
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Kent));
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Sussex));
+            BuildTeletextPage(_tl.CreateTravelTrainsPage());
           
             // Business section
             BuildTeletextPage(Graphics.PromoBusiness);
@@ -77,6 +82,8 @@ public class CarouselService
             BuildTeletextPage(_tt.CreateSchedule(CeefaxSectionType.TVScheduleBBC2));
             BuildTeletextPage(_tt.CreateSchedule(CeefaxSectionType.TVScheduleBBC4));
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Entertainment));
+
+            BuildTeletextPage(Graphics.PromoLinks);
 
             // The Register 
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Register));
