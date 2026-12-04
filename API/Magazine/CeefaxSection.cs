@@ -35,7 +35,6 @@ public class CeefaxSection
             case CeefaxSectionType.WeatherUK:
             case CeefaxSectionType.WeatherForecast1:
             case CeefaxSectionType.WeatherForecast2:
-            case CeefaxSectionType.TravelTrains:
                 HeadingCol = TeletextControl.AlphaYellow;
                 PromoBackground = TeletextControl.AlphaBlue;
                 PromoCol = TeletextControl.AlphaYellow;

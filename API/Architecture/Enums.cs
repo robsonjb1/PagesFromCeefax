@@ -41,8 +41,7 @@ public enum CeefaxSectionType
     MarketsBonds,
     MarketsOpen,
     MarketsOil,
-    Register,
-    TravelTrains
+    Register
 }
 
 public enum TeletextControl

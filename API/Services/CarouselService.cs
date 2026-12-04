@@ -27,11 +27,8 @@ public class CarouselService
     private readonly TeletextPageStandings _ts;
     private readonly TeletextPageMarkets _tm;
 
-    private readonly TeletextPageTravel _tl;
-
-    public CarouselService(TeletextPageNews tn, TeletextPageTravel tl,TeletextPageMarkets tm, TeletextPageStandings ts, TeletextPageWeather tw, TeletextPageTV tt)
+    public CarouselService(TeletextPageNews tn, TeletextPageMarkets tm, TeletextPageStandings ts, TeletextPageWeather tw, TeletextPageTV tt)
     {
-        _tl = tl;
         _tn = tn;
         _tm = tm;
         _ts = ts;
@@ -52,8 +49,7 @@ public class CarouselService
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Technology));
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Kent));
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Sussex));
-            BuildTeletextPage(_tl.CreateTravelTrainsPage());
-          
+           
             // Business section
             BuildTeletextPage(Graphics.PromoBusiness);
             BuildTeletextPage(_tn.CreateNewsSection(CeefaxSectionType.Business));
